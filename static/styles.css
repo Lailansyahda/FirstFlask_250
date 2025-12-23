@@ -1,0 +1,81 @@
+body {
+    background: linear-gradient(135deg, #ffe6f0, #ffd6e8);
+    font-family: 'Quicksand', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card utama */
+.card {
+    background-color: #fff;
+    padding: 35px 40px;
+    border-radius: 25px;
+    width: 360px;
+    box-shadow: 0 15px 30px rgba(255, 105, 180, 0.25);
+    text-align: center;
+}
+
+/* Judul */
+.card h2 {
+    color: #ff69b4;
+    margin-bottom: 20px;
+}
+
+/* Input & textarea */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 15px;
+    border: 2px solid #ffb6c1;
+    font-size: 14px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+textarea {
+    height: 90px;
+    resize: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #ff69b4;
+}
+
+/* Tombol */
+button {
+    background-color: #ff69b4;
+    border: none;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border-radius: 20px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #ff1493;
+    transform: scale(1.03);
+}
+
+/* Hasil pesan */
+.hasil {
+    margin-top: 25px;
+    background-color: #fff0f5;
+    padding: 15px;
+    border-radius: 18px;
+}
+
+.hasil .nama {
+    color: #ff69b4;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.hasil .pesan {
+    color: #555;
+    font-style: italic;
+}
